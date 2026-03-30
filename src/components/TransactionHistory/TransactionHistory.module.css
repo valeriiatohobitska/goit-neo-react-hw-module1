@@ -1,0 +1,70 @@
+.transactionHistory {
+  width: min(100%, 1000px);
+  margin: 0 auto 32px;
+  border-collapse: collapse;
+  table-layout: fixed;
+  background-color: #ffffff;
+}
+
+.transactionHistory th,
+.cell {
+  width: 33.333%;
+  border: 2px solid #111111;
+  padding: 16px 14px;
+  text-align: center;
+}
+
+.head th {
+  background-color: #2d2d2d;
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: capitalize;
+}
+
+.cell {
+  color: #000000;
+  font-size: 26px;
+  line-height: 1.2;
+  text-transform: capitalize;
+}
+
+.row:nth-child(even) {
+  background-color: #d3d3d3;
+}
+
+@media (max-width: 768px) {
+  .transactionHistory th,
+  .cell {
+    border-width: 2px;
+    padding: 16px 10px;
+  }
+
+  .head th {
+    font-size: 24px;
+  }
+
+  .cell {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .transactionHistory {
+    margin-bottom: 24px;
+  }
+
+  .transactionHistory th,
+  .cell {
+    padding: 12px 8px;
+  }
+
+  .head th {
+    font-size: 16px;
+  }
+
+  .cell {
+    font-size: 16px;
+  }
+}

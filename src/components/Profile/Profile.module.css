@@ -1,0 +1,179 @@
+.profile {
+  width: min(100%, 700px);
+  margin: 20px auto 28px;
+  border: 3px solid #2f2f2f;
+  border-radius: 18px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.description {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 28px 20px 24px;
+}
+
+.avatar {
+  width: 250px;
+  height: 250px;
+  margin-bottom: 24px;
+  border-radius: 50%;
+  background-color: #2d2d2d;
+  object-fit: cover;
+}
+
+.name {
+  margin: 0 0 16px;
+  color: #000000;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.tag,
+.location {
+  margin: 0;
+  color: #8b8b8b;
+  font-size: 34px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.tag {
+  margin-bottom: 8px;
+}
+
+.stats {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 3px solid #8b8b8b;
+  background-color: #d3d3d3;
+}
+
+.statsItem {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 22px 14px;
+}
+
+.statsItem:not(:last-child) {
+  border-right: 3px solid #8b8b8b;
+}
+
+.label {
+  color: #000000;
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+.quantity {
+  color: #000000;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+@media (max-width: 768px) {
+  .profile {
+    width: min(100%, 500px);
+    border-width: 3px;
+    border-radius: 16px;
+  }
+
+  .description {
+    padding: 24px 18px 20px;
+  }
+
+  .avatar {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 20px;
+  }
+
+  .name {
+    margin-bottom: 12px;
+    font-size: 42px;
+  }
+
+  .tag,
+  .location {
+    font-size: 28px;
+  }
+
+  .stats {
+    border-top-width: 3px;
+  }
+
+  .statsItem {
+    gap: 10px;
+    padding: 18px 10px;
+  }
+
+  .statsItem:not(:last-child) {
+    border-right-width: 3px;
+  }
+
+  .label {
+    font-size: 26px;
+  }
+
+  .quantity {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile {
+    margin: 16px auto;
+    border-width: 2px;
+    border-radius: 14px;
+  }
+
+  .description {
+    padding: 20px 16px;
+  }
+
+  .avatar {
+    width: 160px;
+    height: 160px;
+    margin-bottom: 18px;
+  }
+
+  .name {
+    margin-bottom: 10px;
+    font-size: 32px;
+  }
+
+  .tag,
+  .location {
+    font-size: 22px;
+  }
+
+  .stats {
+    border-top-width: 2px;
+  }
+
+  .statsItem {
+    gap: 8px;
+    padding: 16px 8px;
+  }
+
+  .statsItem:not(:last-child) {
+    border-right-width: 2px;
+  }
+
+  .label {
+    font-size: 20px;
+  }
+
+  .quantity {
+    font-size: 28px;
+  }
+}
