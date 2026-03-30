@@ -13,7 +13,9 @@ const TransactionHistory = ({ items }) => {
       <tbody>
         {items.map(item => (
           <tr className={css.row} key={item.id}>
-            <td className={css.cell}>{item.type[0].toUpperCase() + item.type.slice(1)}</td>
+            <td className={css.cell}>
+              {item.type[0].toUpperCase() + item.type.slice(1)}
+            </td>
             <td className={css.cell}>{item.amount}</td>
             <td className={css.cell}>{item.currency}</td>
           </tr>
